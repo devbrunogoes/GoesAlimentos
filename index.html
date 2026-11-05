@@ -3,197 +3,506 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Goes Alimentos</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="icon" href="assets/img/logo-borda-goesA.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goes Alimentos | Torresmo artesanal, temperos e conservas — Jales e região</title>
+  <meta name="description" content="Goes Alimentos: torresmo artesanal, tempero caseiro, pimentas e conservas, com tradição desde 2012. Conheça os produtos e seja parceiro comercial. Atendemos Jales e toda a região." />
+  <meta name="theme-color" content="#171513" />
+  <link rel="canonical" href="https://devbrunogoes.github.io/GoesAlimentos/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Goes Alimentos" />
+  <meta property="og:title" content="Goes Alimentos | O sabor que conquista. A crocância que fideliza." />
+  <meta property="og:description" content="Torresmo artesanal, tempero caseiro, pimentas e conservas. Conheça nossos produtos e seja parceiro comercial da Goes Alimentos." />
+  <meta property="og:url" content="https://devbrunogoes.github.io/GoesAlimentos/" />
+  <meta property="og:image" content="https://devbrunogoes.github.io/GoesAlimentos/assets/img/optimized/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Linha de produtos Goes Alimentos: torresmo, tempero caseiro e conservas de pimenta, alho e gengibre." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Goes Alimentos | O sabor que conquista. A crocância que fideliza." />
+  <meta name="twitter:description" content="Torresmo artesanal, tempero caseiro, pimentas e conservas. Seja parceiro comercial da Goes Alimentos." />
+  <meta name="twitter:image" content="https://devbrunogoes.github.io/GoesAlimentos/assets/img/optimized/og-image.jpg" />
+
+  <!-- Ícones -->
+  <link rel="icon" href="assets/img/optimized/icon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/optimized/icon-180.png" />
+
+  <!-- Desempenho: fontes próprias, imagem principal e CSS -->
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="assets/img/optimized/hero-1200.webp" imagesrcset="assets/img/optimized/hero-720.webp 720w, assets/img/optimized/hero-1200.webp 1200w" imagesizes="(min-width: 64em) 52vw, 100vw" fetchpriority="high" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Dados estruturados -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devbrunogoes.github.io/GoesAlimentos/#organizacao",
+        "name": "Goes Alimentos",
+        "url": "https://devbrunogoes.github.io/GoesAlimentos/",
+        "logo": "https://devbrunogoes.github.io/GoesAlimentos/assets/img/optimized/logo-goes.png",
+        "image": "https://devbrunogoes.github.io/GoesAlimentos/assets/img/optimized/og-image.jpg",
+        "description": "Fabricante de torresmo artesanal, tempero caseiro, pimentas e conservas, com história iniciada em 2012 por Eliana e Devair.",
+        "foundingDate": "2012",
+        "founder": [
+          { "@type": "Person", "name": "Eliana" },
+          { "@type": "Person", "name": "Devair" }
+        ],
+        "email": "alimentosgoes@gmail.com",
+        "telephone": "+55 17 99632-7686",
+        "areaServed": "Jales e região, SP, Brasil",
+        "sameAs": ["https://www.instagram.com/goes.alimentos"],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+55 17 99632-7686",
+          "email": "alimentosgoes@gmail.com",
+          "availableLanguage": "pt-BR"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "Goes Alimentos",
+        "url": "https://devbrunogoes.github.io/GoesAlimentos/",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://devbrunogoes.github.io/GoesAlimentos/#organizacao" }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
-  <a href="https://wa.me/5517996327686" class="mascote-float" target="_blank" title="Fale conosco no WhatsApp">
-    <img src="assets/img/MascoteTorresmoGoes.png" alt="Mascote da Goes Alimentos" />
-  </a>
-  <header class="header">
-    <div class="container">
-      <img src="assets/img/Logo-GoesA-semfundo.png" alt="Logo Goes Alimentos" class="logo">
-     
-      <nav>
-        <ul class="menu">
+  <!-- Ícones reutilizáveis -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" /></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.3" cy="6.7" r=".6" /></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 7 8.5 6 8.5-6" /></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" /></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho -->
+  <header class="site-header" data-header>
+    <div class="container site-header__bar">
+      <a class="brand" href="#inicio" aria-label="Goes Alimentos — ir para o início">
+        <img src="assets/img/optimized/logo-goes-dourado.webp" alt="Goes Alimentos" width="746" height="435" />
+      </a>
+
+      <nav id="menu" class="nav" aria-label="Principal" data-nav>
+        <ul class="nav__list">
+          <li><a href="#inicio">Início</a></li>
           <li><a href="#produtos">Produtos</a></li>
-          <li><a href="#diferenciais">Diferenciais</a></li>
-          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#parceiro" class="nav__highlight">Seja nosso parceiro</a></li>
+          <li><a href="#historia">Nossa história</a></li>
+          <li><a href="#qualidade">Qualidade</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
+        <a class="btn btn--gold btn--sm nav__cta" href="https://wa.me/5517996327686?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20produtos%20da%20Goes%20Alimentos." target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          WhatsApp
+        </a>
       </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container">
-      <h1>Goes Alimentos</h1>
-      <p>Sabores autênticos, crocância incomparável e qualidade garantida.</p>
-      <a href="#produtos" class="btn-destaque">Veja nossos produtos</a>
-    </div>
-  </section>
+  <main id="conteudo">
 
-  <section id="produtos" class="produtos">
-    <div class="container">
-      <h2>Nossos Produtos</h2>
-      <div class="grid-produtos">
-        <div class="produto">
-          <img src="assets/img/TorresmoPreFrito.png" alt="Torresmo Tradicional Pré-Frito de 1kg">
-          <h3>Torresmo Goes 1kg Pré-frito</h3>
-          <p>Nosso torresmo pré-frito é preparado artesanalmente e vendido sob encomenda, garantindo mais frescor e qualidade em cada entrega. Pronto para finalizar na hora, ele proporciona crocância perfeita em poucos minutos, mantendo sabor marcante e padronização ideal para bares, eventos e revendas. Praticidade para você, experiência irresistível para seus clientes.</p>
+    <!-- 1. Hero -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <h1 id="hero-title" class="hero__title">
+            <span>O sabor que conquista.</span>
+            <span class="hero__title-alt">A crocância que fideliza.</span>
+          </h1>
+          <p class="hero__lead">Produtos de qualidade, tradição e sabor para consumidores e estabelecimentos que valorizam o melhor da alimentação.</p>
+          <div class="hero__actions">
+            <a class="btn btn--ghost" href="#produtos">Conheça nossos produtos</a>
+            <a class="btn btn--gold" href="#parceiro">
+              Seja nosso parceiro comercial
+              <svg class="icon icon--stroke" aria-hidden="true"><use href="#i-arrow" /></svg>
+            </a>
+          </div>
         </div>
-        <div class="produto">
-          <img src="assets/img/Torresmo1kg.jpeg" alt="Torresmo Tradicional de 1kg">
-          <h3>Torresmo Goes 1kg</h3>
-          <p>Ideal para eventos, bares, revendas ou para quem não abre mão de quantidade e qualidade. Nosso torresmo de 1kg é feito sob encomenda, garantindo produto sempre fresco, crocante e padronizado. Sabor artesanal que conquista clientes e deixa qualquer ocasião ainda mais especial.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/Torresmo200g.jpeg" alt="Torresmo Tradicional de 100g">
-          <h3>Torresmo Goes 200g</h3>
-          <p>A porção perfeita para quem quer praticidade sem abrir mão do sabor. Crocante na medida certa, feito com o mesmo padrão de qualidade da nossa versão tradicional. Ideal para acompanhar uma bebida gelada ou dar um toque especial às suas receitas.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/Torresmo200g.jpeg" alt="Torresmo Tradicional de 200g">
-          <h3>Torresmo Goes 100g</h3>
-          <p>Pequeno no tamanho, gigante no sabor. Perfeito para um lanche rápido ou para levar na bolsa e saborear a qualquer momento. Crocância irresistível e tempero equilibrado que conquistam desde a primeira mordida.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/Tempero500g.jpeg" alt="Tempero Caseiro de 500g">
-          <h3>Tempero Caseiro</h3>
-          <p>Receita exclusiva da família Goes, feita com ingredientes selecionados para realçar o sabor de carnes, arroz, feijão e muito mais. Um toque caseiro que transforma qualquer prato em uma experiência cheia de sabor e tradição.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/biquinho_fundobranco.jpeg" alt="Pimenta Artesanal">
-          <h3>Pimenta Biquinho</h3>
-          <p>Leve, aromática e saborosa, perfeita para quem gosta de um toque especial sem exagerar na picância. Ideal para acompanhar churrascos, petiscos e pratos do dia a dia.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/dedodemoca_fundobranco.jpeg" alt="Pimenta Artesanal">
-          <h3>Pimenta Dedo de Moça(Sem semente)</h3>
-          <p>Sabor marcante e picância equilibrada, preparada com ingredientes selecionados. Perfeita para dar personalidade a molhos, carnes e receitas especiais.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/alho_fundobranco.jpeg" alt="Pimenta Artesanal">
-          <h3>Alho Curtido no Azeite</h3>
-          <p>Alho selecionado e curtido no azeite, com sabor marcante e textura macia. Perfeito para acompanhar petiscos, churrascos e dar mais sabor às suas receitas.</p>
-        </div>
-        <div class="produto">
-          <img src="assets/img/gengibre_fundobranco.jpeg" alt="Pimenta Artesanal">
-          <h3>Gengibre em Conserva</h3>
-          <p>Gengibre preparado em conserva, com aroma fresco e leve picância. Ideal para carnes, saladas, molhos e até drinks especiais.</p>
-        </div>
+
+        <figure class="hero__media">
+          <img
+            src="assets/img/optimized/hero-1200.webp"
+            srcset="assets/img/optimized/hero-720.webp 720w, assets/img/optimized/hero-1200.webp 1200w"
+            sizes="(min-width: 64em) 52vw, 100vw"
+            width="1200" height="800"
+            fetchpriority="high"
+            alt="Linha de produtos Goes Alimentos: torresmo em pacotes de 1 kg, 200 g e 100 g, tempero caseiro e conservas de pimenta, alho e gengibre." />
+        </figure>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="diferenciais" class="diferenciais">
-    <div class="container">
-      <h2>Por que escolher os nossos produtos?</h2>
-      <ul class="lista-diferenciais">
-        <li>✅ Ingredientes selecionados, sem conservantes e 100% naturais</li>
-        <li>✅ Produção artesanal com receita de família e tradição de verdade</li>
-        <li>✅ Embalagens seguras, lacradas e prontas para consumo</li>
+    <section class="facts" aria-label="A Goes em poucas palavras">
+      <ul class="container facts__list">
+        <li data-reveal style="--i:0">
+          <strong>Desde 2012</strong>
+          <span>História iniciada por Eliana e Devair, com trabalho e dedicação.</span>
+        </li>
+        <li data-reveal style="--i:1">
+          <strong>Torresmo, temperos e conservas</strong>
+          <span>Uma linha completa para o seu balcão, sua cozinha ou sua prateleira.</span>
+        </li>
+        <li data-reveal style="--i:2">
+          <strong>Jales e toda a região</strong>
+          <span>Atendimento direto com a equipe da Goes, pelo WhatsApp.</span>
+        </li>
       </ul>
-    </div>
-  </section>
+    </section>
 
+    <!-- 2. Produtos -->
+    <section id="produtos" class="section products" aria-labelledby="produtos-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2 id="produtos-title">Nossos produtos</h2>
+          <p>Torresmo crocante, tempero caseiro, pimentas e conservas. Escolha uma categoria e peça informações pelo WhatsApp.</p>
+        </header>
 
-  <section class="depoimentos">
-    <div class="container">
-      <h2>O que dizem nossos clientes</h2>
-      <div class="grid-depoimentos">
-        <div class="depoimento">
-          <p>"Já provei vários, mas o da Goes Alimentos é imbatível. Crocância e sabor fora do comum!"</p>
-          <span>— Miguel. Votuporanga - SP</span>
+        <div class="filters" role="group" aria-label="Filtrar produtos por categoria" data-product-filters data-reveal>
+          <!-- botões gerados em assets/js/components/products.js -->
         </div>
-        <div class="depoimento">
-          <p>"A pimenta artesanal é viciante! Não deixo faltar na minha casa."</p>
-          <span>— Carla. Santa Fé do Sul - SP</span>
+        <p class="visually-hidden" role="status" aria-live="polite" data-product-status></p>
+
+        <div class="product-grid" data-product-grid aria-busy="true">
+          <p class="product-grid__message">Carregando produtos…</p>
         </div>
-        <div class="depoimento">
-          <p>"Comprei por curiosidade e me tornei cliente fiel. Qualidade impecável!"</p>
-          <span>— Marcos. Jales - SP</span>
+        <noscript>
+          <p class="product-grid__message">Ative o JavaScript para ver a vitrine de produtos ou
+            <a href="https://wa.me/5517996327686">fale com a Goes pelo WhatsApp</a>.</p>
+        </noscript>
+
+        <p class="products__note" data-reveal>
+          Compra para revenda ou em maior quantidade?
+          <a href="#parceiro">Fale com a nossa equipe comercial</a>.
+        </p>
+      </div>
+    </section>
+
+    <template id="product-card-template">
+      <article class="product-card">
+        <div class="product-card__media">
+          <img data-img width="720" height="900" loading="lazy" decoding="async" alt="" />
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__presentation" data-presentation></p>
+          <h3 class="product-card__name" data-name></h3>
+          <p class="product-card__description" data-description></p>
+          <ul class="product-card__facts" data-facts></ul>
+          <a class="btn btn--dark btn--block" data-whatsapp href="#" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+            Solicitar informações
+          </a>
+        </div>
+      </article>
+    </template>
+
+    <!-- 3. Parceiros -->
+    <section id="parceiro" class="section partner on-dark" aria-labelledby="parceiro-title">
+      <div class="container partner__grid">
+        <div class="partner__content">
+          <h2 id="parceiro-title" data-reveal>Seu estabelecimento merece produtos que conquistam clientes.</h2>
+          <p class="partner__intro" data-reveal>
+            A Goes Alimentos leva torresmo, temperos e conservas para quem vende e serve alimentos.
+            Fale com a nossa equipe e conheça as condições para ter a linha Goes no seu negócio.
+          </p>
+
+          <h3 class="partner__subtitle" data-reveal>Para quem vende e serve</h3>
+          <ul class="segments" data-reveal>
+            <li>Supermercados</li>
+            <li>Mercados e mercearias</li>
+            <li>Quitandas</li>
+            <li>Bares e restaurantes</li>
+            <li>Padarias</li>
+            <li>Distribuidoras de bebidas</li>
+            <li>Lojas de conveniência</li>
+          </ul>
+
+          <h3 class="partner__subtitle" data-reveal>Por que ter a Goes no seu estabelecimento</h3>
+          <ul class="advantages">
+            <li data-reveal style="--i:0">
+              <h4>Receita de família, produção artesanal</h4>
+              <p>Produtos feitos com a receita da família Goes e ingredientes selecionados.</p>
+            </li>
+            <li data-reveal style="--i:1">
+              <h4>Torresmo para cada tipo de venda</h4>
+              <p>Pacotes de 100 g, 200 g e 1 kg, este também pensado para bares, eventos e revendas.</p>
+            </li>
+            <li data-reveal style="--i:2">
+              <h4>Frescor e padronização</h4>
+              <p>Torresmo pré-frito e de 1 kg feitos sob encomenda: fresco, crocante e padronizado.</p>
+            </li>
+            <li data-reveal style="--i:3">
+              <h4>Linha completa</h4>
+              <p>Tempero caseiro, pimentas e conservas completam o torresmo no seu balcão.</p>
+            </li>
+            <li data-reveal style="--i:4">
+              <h4>Embalagens seguras</h4>
+              <p>Embalagens lacradas e prontas para consumo.</p>
+            </li>
+            <li data-reveal style="--i:5">
+              <h4>Quem conhece o comércio da região</h4>
+              <p>Da venda de porta em porta em Jales e região até os mercados, onde entregamos desde 2020.</p>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="partner__form-wrap" data-reveal>
+          <form class="partner-form" data-partner-form novalidate aria-labelledby="form-title">
+            <h3 id="form-title">Quero ser parceiro</h3>
+            <p class="partner-form__lead">Preencha os dados do seu estabelecimento. Continuamos a conversa pelo WhatsApp.</p>
+
+            <div class="field">
+              <label for="f-estabelecimento">Nome do estabelecimento</label>
+              <input id="f-estabelecimento" name="estabelecimento" type="text" autocomplete="organization" required aria-describedby="f-estabelecimento-erro" />
+              <p class="field__error" id="f-estabelecimento-erro" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-responsavel">Nome do responsável</label>
+              <input id="f-responsavel" name="responsavel" type="text" autocomplete="name" required aria-describedby="f-responsavel-erro" />
+              <p class="field__error" id="f-responsavel-erro" aria-live="polite"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-cidade">Cidade</label>
+                <input id="f-cidade" name="cidade" type="text" autocomplete="address-level2" required aria-describedby="f-cidade-erro" />
+                <p class="field__error" id="f-cidade-erro" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-tipo">Tipo de estabelecimento</label>
+                <select id="f-tipo" name="tipo" required aria-describedby="f-tipo-erro">
+                  <option value="">Selecione…</option>
+                </select>
+                <p class="field__error" id="f-tipo-erro" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-telefone">Telefone / WhatsApp</label>
+              <input id="f-telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(17) 99999-9999" required aria-describedby="f-telefone-erro" />
+              <p class="field__error" id="f-telefone-erro" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-mensagem">Mensagem <span class="field__optional">(opcional)</span></label>
+              <textarea id="f-mensagem" name="mensagem" rows="3" maxlength="520" aria-describedby="f-mensagem-erro"></textarea>
+              <p class="field__hint"><span data-counter>0/500</span></p>
+              <p class="field__error" id="f-mensagem-erro" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn--gold btn--caps btn--block btn--lg" type="submit" data-form-submit>
+              <span class="btn__label">Quero ser um parceiro Goes</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="partner-form__consent">Ao enviar, você concorda com o uso dos dados para nosso atendimento, conforme a <a href="politica-de-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+
+            <div class="form-feedback" data-form-feedback role="status" aria-live="polite" hidden></div>
+
+            <p class="partner-form__alt">
+              Prefere falar agora?
+              <a href="https://wa.me/5517996327686?text=Ol%C3%A1!%20Tenho%20um%20estabelecimento%20e%20gostaria%20de%20ser%20parceiro%20comercial%20da%20Goes%20Alimentos." target="_blank" rel="noopener">Chame no WhatsApp</a>
+            </p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Nossa história -->
+    <section id="historia" class="section history" aria-labelledby="historia-title">
+      <div class="container history__grid">
+        <figure class="history__photo" data-reveal>
+          <img
+            src="assets/img/optimized/fundadores-900.webp"
+            srcset="assets/img/optimized/fundadores-520.webp 520w, assets/img/optimized/fundadores-900.webp 900w"
+            sizes="(min-width: 64em) 40vw, 100vw"
+            width="900" height="1350" loading="lazy" decoding="async"
+            alt="Eliana e Devair, fundadores da Goes Alimentos, sorrindo lado a lado." />
+          <figcaption>Eliana e Devair, fundadores da Goes Alimentos</figcaption>
+        </figure>
+
+        <div class="history__content">
+          <h2 id="historia-title" data-reveal>Uma história construída com trabalho, tradição e sabor.</h2>
+          <p class="history__intro" data-reveal>
+            Fundada em 2012, a Goes Alimentos nasceu do sonho e da dedicação de Eliana e Devair, que transformaram a
+            paixão pela cozinha em uma marca feita com carinho, trabalho e verdade.
+          </p>
+
+          <ol class="timeline">
+            <li data-reveal style="--i:0">
+              <span class="timeline__label">2012</span>
+              <p>A Goes Alimentos começa a sua história, construída por Eliana e Devair.</p>
+            </li>
+            <li data-reveal style="--i:1">
+              <span class="timeline__label">No começo</span>
+              <p>O torresmo era vendido cru e congelado, sempre com foco em qualidade e no sabor caseiro.</p>
+            </li>
+            <li data-reveal style="--i:2">
+              <span class="timeline__label">Com o crescimento da procura</span>
+              <p>Veio a evolução para o torresmo pré-frito: mais praticidade para os clientes, sem perder a crocância e o padrão artesanal.</p>
+            </li>
+            <li data-reveal style="--i:3">
+              <span class="timeline__label">Ao longo da trajetória</span>
+              <p>Eliana e Devair construíram a marca de porta em porta, atendendo comércios de Jales e de toda a região.</p>
+            </li>
+            <li data-reveal style="--i:4">
+              <span class="timeline__label">2020</span>
+              <p>Mais um grande passo: a Goes passa a entregar também nos mercados da região, levando seus produtos para ainda mais famílias.</p>
+            </li>
+          </ol>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <!-- 5. Qualidade e produção -->
+    <section id="qualidade" class="section quality" aria-labelledby="qualidade-title">
+      <div class="container">
+        <header class="section-head section-head--wide" data-reveal>
+          <h2 id="qualidade-title">O cuidado por trás de cada produto Goes.</h2>
+          <p>Quem compra para revender precisa de um produto em que possa confiar. É esse cuidado que colocamos na receita, na produção e na embalagem.</p>
+        </header>
 
-  <section id="sobre" class="sobre">
-    <div class="container" style="display: flex; flex-wrap: wrap; align-items: center; gap: 2rem;">
-      <div style="flex: 1; min-width: 280px;">
-        <img src="assets/img/fundadores_eliana_e_devair.png" alt="Equipe Goes Alimentos"
-          style="width: 100%; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+        <div class="quality__grid">
+          <div class="quality__photos">
+            <figure data-reveal>
+              <img src="assets/img/optimized/detalhe-torresmo.webp" width="600" height="750" loading="lazy" decoding="async"
+                alt="Detalhe da embalagem do Torresmo Goes de 1 kg, com rótulo e torresmo crocante à mostra." />
+              <figcaption>Torresmo Goes 1kg</figcaption>
+            </figure>
+          </div>
+
+          <ul class="pillars">
+            <li data-reveal style="--i:0">
+              <h3>Ingredientes selecionados</h3>
+              <p>Receitas preparadas com ingredientes selecionados, do torresmo às conservas.</p>
+            </li>
+            <li data-reveal style="--i:1">
+              <h3>Produção artesanal</h3>
+              <p>Feita com a receita da família Goes, com o mesmo cuidado desde 2012.</p>
+            </li>
+            <li data-reveal style="--i:2">
+              <h3>Frescor sob encomenda</h3>
+              <p>O torresmo pré-frito e o de 1 kg são feitos sob encomenda, para chegar mais frescos.</p>
+            </li>
+            <li data-reveal style="--i:3">
+              <h3>Padronização</h3>
+              <p>Produto sempre crocante e padronizado, pensado para bares, eventos e revendas.</p>
+            </li>
+            <li data-reveal style="--i:4">
+              <h3>Embalagem segura</h3>
+              <p>Embalagens lacradas e prontas para consumo.</p>
+            </li>
+            <li data-reveal style="--i:5">
+              <h3>Identificação no rótulo</h3>
+              <p>Peso e informações do produto identificados no rótulo de cada embalagem.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Fotos reais da fábrica: preencha SITE.qualityGallery em assets/js/config.js -->
+        <div class="gallery" data-quality-gallery hidden></div>
       </div>
-      <div style="flex: 2; min-width: 280px;">
-        <h2>Sobre Nós</h2>
-        <p>Fundada em 2012, a Goes Alimentos nasceu do sonho e da dedicação dos fundadores Eliana e Devair, que
-          transformaram a paixão pela cozinha em uma marca feita com carinho, trabalho e verdade.</p>
-        <p>No começo, o torresmo era vendido cru e congelado, sempre com foco em qualidade e no sabor caseiro. Com o
-          crescimento da procura, veio a evolução para o torresmo pré-frito, trazendo mais praticidade para os
-          clientes sem perder a crocância e o padrão artesanal.</p>
-        <p>Durante essa trajetória, Eliana e Devair construíram a marca de porta em porta, atendendo comércios de
-          Jales e toda a região. Em 2020, demos mais um grande passo: começamos a entregar também nos mercados da
-          região, levando nossos produtos para ainda mais famílias.</p>
+    </section>
+
+    <!-- 6. Chamada comercial -->
+    <section id="contato" class="cta" aria-labelledby="cta-title">
+      <div class="container cta__grid">
+        <img class="cta__mascot" src="assets/img/optimized/mascote-goes.webp" width="401" height="850" loading="lazy" decoding="async"
+          alt="Mascote oficial da Goes Alimentos: porquinho rosa com chapéu de chef e avental branco com a logo Goes." data-reveal />
+        <div class="cta__content">
+          <h2 id="cta-title" data-reveal>Vamos levar a qualidade Goes até o seu estabelecimento?</h2>
+          <p data-reveal>Entre em contato com nossa equipe e conheça nossas soluções para o seu negócio.</p>
+          <div class="cta__actions" data-reveal>
+            <a class="btn btn--dark btn--caps btn--lg" href="https://wa.me/5517996327686?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20produtos%20da%20Goes%20Alimentos." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+              Falar com a Goes
+            </a>
+          </div>
+          <ul class="cta__links" data-reveal>
+            <li><a href="https://www.instagram.com/goes.alimentos" target="_blank" rel="noopener"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-instagram" /></svg>@goes.alimentos</a></li>
+            <li><a href="mailto:alimentosgoes@gmail.com"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-mail" /></svg>alimentosgoes@gmail.com</a></li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-
-  <section class="cta-final">
-    <div class="container">
-      <h2>Gostou? Faça seu pedido agora mesmo!</h2>
-      <p>Faça já a sua encomenda dos nossos produtos de qualidade e de quem entende de sabor. É só clicar no botão
-        abaixo e falar com a gente no WhatsApp!</p>
-      <a href="https://wa.me/5517996327686" class="btn-destaque">Fazer Pedido no WhatsApp</a>
-    </div>
-  </section>
-
-
-  <section id="contato" class="contato">
-  <div class="container">
-    <h2>Fale com a gente</h2>
-
-    <div class="contato-info">
-      <p>
-        <img src="https://img.icons8.com/material-rounded/24/d4af37/email.png" alt="E-mail" />
-        alimentosgoes@gmail.com
-      </p>
-
-      <p>
-        <a href="https://wa.me/5517996327686" target="_blank">
-          <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp" />
-          (17) 99632-7686
+  <!-- 7. Rodapé -->
+  <footer class="site-footer on-dark">
+    <div class="container site-footer__grid">
+      <div class="site-footer__about">
+        <a class="brand" href="#inicio" aria-label="Goes Alimentos — voltar ao topo">
+          <img src="assets/img/optimized/logo-goes-dourado.webp" alt="Goes Alimentos" width="746" height="435" loading="lazy" decoding="async" />
         </a>
-      </p>
+        <p>Torresmo artesanal, tempero caseiro, pimentas e conservas. Uma história de trabalho, tradição e sabor, iniciada em 2012 por Eliana e Devair.</p>
+      </div>
 
-      <p>
-        <a href="https://www.instagram.com/goes.alimentos" target="_blank">
-          <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" />
-          @goes.alimentos
-        </a>
-      </p>
+      <nav class="site-footer__nav" aria-label="Rodapé">
+        <h2>Navegação</h2>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#parceiro">Seja nosso parceiro</a></li>
+          <li><a href="#historia">Nossa história</a></li>
+          <li><a href="#qualidade">Qualidade</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
 
-      <p>
-        <img src="https://img.icons8.com/ios-filled/24/d4af37/marker.png" alt="Localização" />
-        Atendemos Jales e toda a região
-      </p>
+      <div class="site-footer__contact">
+        <h2>Contato</h2>
+        <ul>
+          <li><a href="https://wa.me/5517996327686" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>(17) 99632-7686</a></li>
+          <li><a href="https://www.instagram.com/goes.alimentos" target="_blank" rel="noopener"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-instagram" /></svg>@goes.alimentos</a></li>
+          <li><a href="mailto:alimentosgoes@gmail.com"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-mail" /></svg>alimentosgoes@gmail.com</a></li>
+          <li><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-pin" /></svg><span>Atendemos Jales e toda a região</span></li>
+          <li data-address hidden><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-pin" /></svg><span data-address-text></span></li>
+        </ul>
+      </div>
     </div>
-  </div>
-</section>
-
-
-
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2025 Goes Alimentos — Todos os direitos reservados.</p>
+    <div class="container site-footer__legal">
+      <p>&copy; <span data-year>2026</span> Goes Alimentos. Todos os direitos reservados.<span class="site-footer__cnpj" hidden> CNPJ <span data-cnpj></span></span></p>
+      <div class="site-footer__legal-links">
+        <a href="politica-de-privacidade.html">Política de privacidade</a>
+        <button type="button" class="link-button" data-consent-open>Preferências de cookies</button>
+      </div>
     </div>
   </footer>
+
+  <!-- WhatsApp flutuante, com o mascote oficial -->
+  <a class="wa-float" href="https://wa.me/5517996327686?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20produtos%20da%20Goes%20Alimentos." target="_blank" rel="noopener" aria-label="Fale com a gente pelo WhatsApp da Goes">
+    <span class="wa-float__bubble">Fale com a gente</span>
+    <span class="wa-float__mascot">
+      <img src="assets/img/optimized/mascote-goes.webp" width="401" height="850" alt="" loading="lazy" decoding="async" />
+      <span class="wa-float__badge"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg></span>
+    </span>
+  </a>
+
+  <script type="module" src="assets/js/main.js"
+    onerror="var g=document.querySelector('[data-product-grid]');if(g){g.innerHTML='<p class=&quot;product-grid__message&quot;>Não foi possível carregar os produtos agora. <a href=&quot;https://wa.me/5517996327686&quot;>Fale com a Goes pelo WhatsApp</a>.</p>';g.removeAttribute('aria-busy');}"></script>
 </body>
 
 </html>

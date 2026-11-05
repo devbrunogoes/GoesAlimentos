@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devbrunogoes.github.io/GoesAlimentos/sitemap.xml

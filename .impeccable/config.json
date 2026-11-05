@@ -1,0 +1,68 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-30T00:33:38.688Z",
+        "reason": "assistant: <img data-img> lives inside <template id=product-card-template>; src/alt are set per product by assets/js/components/products.js, never rendered empty"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-30T00:40:21.948Z",
+        "reason": "assistant: sections are full-bleed bands whose .container child is inset by padding-inline (verified in 1440/820/390 screenshots); detector reads the band, not the container"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-10-30T00:40:22.629Z",
+        "reason": "user confirmed: off-white #F7F4ED is part of the brand palette the user specified"
+      },
+      {
+        "rule": "overused-font",
+        "value": "fraunces",
+        "createdAt": "2026-10-30T00:40:26.421Z",
+        "reason": "assistant: deliberate display serif for the brand's tradition/sophistication, reviewed visually; self-hosted, paired with Hanken Grotesk"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "assets/css/sections.css"
+        ],
+        "createdAt": "2026-10-30T00:40:27.866Z",
+        "reason": "assistant: 3px rail of the history timeline (an axis for dots), not a card accent stripe"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "politica-de-privacidade.html"
+        ],
+        "createdAt": "2026-10-30T00:44:11.648Z",
+        "reason": "assistant: same as index.html — band inset comes from padding-inline on the .container child, verified in screenshots"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "politica-de-privacidade.html"
+        ],
+        "createdAt": "2026-10-30T00:44:11.940Z",
+        "reason": "user confirmed: off-white #F7F4ED is part of the brand palette the user specified"
+      }
+    ]
+  }
+}
