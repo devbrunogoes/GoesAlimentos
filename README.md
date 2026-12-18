@@ -26,6 +26,7 @@ assets/
 - **Razão social, CNPJ e endereço:** `legalName`, `cnpj` e `address` em `config.js` (aparecem no rodapé e na Política de Privacidade).
 - **Aviso de cookies:** `assets/js/components/consent.js`. Para ativar uma ferramenta de análise, coloque os scripts em `SITE.consentScripts.analytics` (`config.js`): eles só carregam depois do consentimento. **Atualize também a seção 6 da Política de Privacidade**, que hoje diz que nenhuma ferramenta de análise é usada.
 - **Endereço no rodapé:** preencha `SITE.address` em `config.js`. Vazio = não aparece.
+- **Seção "Onde estamos" (endereço, mapa e dados da empresa):** fica escrita no `index.html` (seção `#localizacao`), junto com os dados estruturados (SEO) no topo do arquivo. Se o endereço mudar, atualize os links "Como chegar" e "Abrir no Waze" e o `data-map-src` do mapa. O mapa do Google só carrega quando o visitante clica em "Mostrar mapa" (`assets/js/components/map.js`).
 - **Fotos de fábrica / processo:** preencha `SITE.qualityGallery` em `config.js`. Vazio = a galeria não aparece.
 
 ## Testar localmente

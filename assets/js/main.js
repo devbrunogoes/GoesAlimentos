@@ -4,6 +4,7 @@ import { initPartnerForm } from './components/partner-form.js';
 import { initReveal } from './components/reveal.js';
 import { initConsent } from './components/consent.js';
 import { initSiteData } from './components/site-data.js';
+import { initMap } from './components/map.js';
 
 initSiteData();
 initConsent();
@@ -11,3 +12,4 @@ initHeader();
 initProducts();
 initPartnerForm();
 initReveal();
+initMap();

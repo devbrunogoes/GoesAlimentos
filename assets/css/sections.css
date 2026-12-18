@@ -297,7 +297,79 @@
   .cta__actions { width: 100%; }
 }
 
-/* ---------- 7. Rodapé ---------- */
+/* ---------- 7. Onde estamos ---------- */
+.location__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: stretch;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+.location .section-head { margin-bottom: 1.75rem; }
+
+.location__address { font-style: normal; font-size: var(--text-lg); line-height: 1.55; }
+.location__address strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.location__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.location__actions .btn:hover .icon--stroke { transform: none; }
+
+
+/* Mapa: começa como uma prévia desenhada em CSS; o iframe do Google entra só quando o visitante pede */
+.map {
+  position: relative;
+  min-height: 28rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--beige-soft);
+}
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.map__placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background-color: var(--beige-soft);
+  background-image:
+    linear-gradient(118deg, transparent calc(50% - 9px), rgb(255 255 255 / 0.85) calc(50% - 9px) calc(50% + 9px), transparent calc(50% + 9px)),
+    linear-gradient(24deg, transparent calc(38% - 5px), rgb(255 255 255 / 0.7) calc(38% - 5px) calc(38% + 5px), transparent calc(38% + 5px)),
+    repeating-linear-gradient(0deg, transparent 0 58px, rgb(255 255 255 / 0.45) 58px 62px),
+    repeating-linear-gradient(90deg, transparent 0 84px, rgb(255 255 255 / 0.45) 84px 88px);
+}
+
+.map__card {
+  display: grid;
+  justify-items: center;
+  gap: 0.85rem;
+  max-width: 20rem;
+  padding: 1.75rem 1.5rem 1.5rem;
+  border-radius: var(--radius);
+  background: var(--offwhite);
+  text-align: center;
+  box-shadow: 0 14px 34px rgb(23 21 19 / 0.14);
+}
+.map__pin { width: 2.25rem; height: 2.25rem; color: var(--gold-text); }
+.map__place { font-weight: 600; line-height: 1.45; }
+.map__note { color: var(--muted); font-size: 0.8125rem; line-height: 1.45; }
+html:not(.js) .map__load { display: none; }
+
+@media (max-width: 63.99em) {
+  .location__grid { grid-template-columns: 1fr; }
+  .map { min-height: 0; aspect-ratio: 4 / 3; }
+}
+
+@media (max-width: 30em) {
+  .location__actions .btn { flex: 1 1 100%; }
+  .map { aspect-ratio: 3 / 4; }
+}
+
+/* ---------- 8. Rodapé ---------- */
 .site-footer { padding-top: clamp(3.5rem, 6vw, 5rem); }
 
 .site-footer__grid {
@@ -308,6 +380,11 @@
 
 .site-footer .brand img { height: 4.25rem; }
 .site-footer__about p { max-width: 26rem; margin-top: 1.25rem; color: var(--muted-on-dark); font-size: var(--text-sm); }
+.site-footer__company { margin-top: 1.25rem; font-size: var(--text-sm); }
+.site-footer__company div { display: flex; flex-wrap: wrap; gap: 0 0.4rem; padding-block: 0.15rem; }
+.site-footer__company dt { color: var(--muted-on-dark); }
+.site-footer__company dt::after { content: ':'; }
+.site-footer__company dd { margin: 0; color: var(--offwhite); font-weight: 600; }
 
 .site-footer h2 { margin-bottom: 1rem; color: var(--beige); font-size: 1.25rem; letter-spacing: 0; }
 .site-footer li { margin-bottom: 0.25rem; }

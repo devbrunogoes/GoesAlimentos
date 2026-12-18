@@ -6,7 +6,7 @@
  */
 
 export const CATEGORIES = [
-  { id: 'torresmo', label: 'Torresmo' },
+  { id: 'torresmo', label: 'Pururuca' },
   { id: 'temperos', label: 'Temperos' },
   { id: 'conservas', label: 'Pimentas e conservas' },
 ];
@@ -17,46 +17,46 @@ export const PRODUCTS = [
   {
     id: 'torresmo-pre-frito-1kg',
     category: 'torresmo',
-    name: 'Torresmo Goes 1kg Pré-frito',
+    name: 'Pururuca Goes 1kg Pré-frita',
     description:
-      'Preparado artesanalmente e vendido sob encomenda, para chegar mais fresco. Basta finalizar na hora para ter crocância perfeita em poucos minutos, com sabor marcante e padronização ideal para bares, eventos e revendas.',
+      'Preparada artesanalmente e vendida sob encomenda, para chegar mais fresca. Basta finalizar na hora para ter crocância perfeita em poucos minutos, com sabor marcante e padronização ideal para bares, eventos e revendas.',
     presentation: '1 kg',
-    facts: ['Pré-frito', 'Sob encomenda'],
+    facts: ['Pré-frita', 'Sob encomenda'],
     image: IMG + 'torresmo-pre-frito-1kg.webp',
-    imageAlt: 'Pacote de 1 kg do Torresmo Pré-frito Goes Alimentos',
+    imageAlt: 'Pacote de 1 kg da Pururuca Pré-frita Goes Alimentos',
   },
   {
     id: 'torresmo-1kg',
     category: 'torresmo',
-    name: 'Torresmo Goes 1kg',
+    name: 'Pururuca Goes 1kg',
     description:
-      'Ideal para eventos, bares, revendas e para quem não abre mão de quantidade e qualidade. Feito sob encomenda, para um produto sempre fresco, crocante e padronizado.',
+      'Ideal para eventos, bares, revendas e para quem não abre mão de quantidade e qualidade. Feita sob encomenda, para um produto sempre fresco, crocante e padronizado.',
     presentation: '1 kg',
     facts: ['Sob encomenda'],
     image: IMG + 'torresmo-1kg.webp',
-    imageAlt: 'Pacote de 1 kg do Torresmo Goes Alimentos',
+    imageAlt: 'Pacote de 1 kg da Pururuca Goes Alimentos',
   },
   {
     id: 'torresmo-200g',
     category: 'torresmo',
-    name: 'Torresmo Goes 200g',
+    name: 'Pururuca Goes 200g',
     description:
-      'A porção prática, sem abrir mão do sabor. Crocante na medida certa e feito com o mesmo padrão de qualidade da versão tradicional. Ótimo para acompanhar uma bebida gelada ou dar um toque especial às receitas.',
+      'A porção prática, sem abrir mão do sabor. Crocante na medida certa e feita com o mesmo padrão de qualidade da versão tradicional. Ótimo para acompanhar uma bebida gelada ou dar um toque especial às receitas.',
     presentation: '200 g',
     facts: ['Não contém glúten', 'Não contém aromatizante'],
     image: IMG + 'torresmo-200g.webp',
-    imageAlt: 'Pacote de 200 g do Torresmo Goes Alimentos',
+    imageAlt: 'Pacote de 200 g da Pururuca Goes Alimentos',
   },
   {
     id: 'torresmo-100g',
     category: 'torresmo',
-    name: 'Torresmo Goes 100g',
+    name: 'Pururuca Goes 100g',
     description:
-      'Pequeno no tamanho, gigante no sabor. Perfeito para um lanche rápido ou para levar na bolsa. Crocância irresistível e tempero equilibrado.',
+      'Pequena no tamanho, gigante no sabor. Perfeito para um lanche rápido ou para levar na bolsa. Crocância irresistível e tempero equilibrado.',
     presentation: '100 g',
     facts: ['Não contém glúten', 'Não contém aromatizante'],
     image: IMG + 'torresmo-100g.webp',
-    imageAlt: 'Pacote de 100 g do Torresmo Goes Alimentos',
+    imageAlt: 'Pacote de 100 g da Pururuca Goes Alimentos',
   },
   {
     id: 'tempero-caseiro-500g',

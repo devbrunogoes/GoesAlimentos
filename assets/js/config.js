@@ -29,9 +29,9 @@ export const SITE = {
   legalName: '36.128.805 ELIANA CORREA DOS SANTOS',
   cnpj: '36.128.805/0001-62',
 
-  // Endereço completo (ex.: 'Rua Exemplo, 123 — Centro, Jales/SP'). Exibido no rodapé.
-  // Dados do cadastro público do CNPJ (a Receita não informa rua e número: complete se desejar).
-  address: 'Parque Industrial III, Jales/SP — CEP 15700-598',
+  // Endereço completo (número 510, informado pela empresa; o cartão do CNPJ traz 508). Exibido no rodapé e na Política de Privacidade.
+  // A seção "Onde estamos" (index.html) e o mapa têm o endereço escrito no HTML: altere lá também.
+  address: 'Rua Affonso Merotti, 510 — Parque Industrial III, Jales/SP — CEP 15700-598',
 
   /**
    * Scripts opcionais, carregados SOMENTE depois que o visitante consente com a categoria
