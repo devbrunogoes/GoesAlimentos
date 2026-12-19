@@ -1,6 +1,6 @@
 # Goes Alimentos — site institucional
 
-Site estático (HTML, CSS e JavaScript nativo, sem build e sem dependências), publicado no GitHub Pages.
+Site estático (HTML, CSS e JavaScript nativo, sem build e sem dependências), publicado em https://www.goesalimentos.com.br (hospedagem na Vercel, domínio na Cloudflare).
 
 ## Estrutura
 

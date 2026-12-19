@@ -5,7 +5,7 @@
  */
 export const SITE = {
   name: 'Goes Alimentos',
-  url: 'https://devbrunogoes.github.io/GoesAlimentos/',
+  url: 'https://www.goesalimentos.com.br/',
   foundedYear: 2012,
 
   whatsapp: {
@@ -16,7 +16,7 @@ export const SITE = {
     handle: '@goes.alimentos',
     url: 'https://www.instagram.com/goes.alimentos',
   },
-  email: 'alimentosgoes@gmail.com',
+  email: 'contato@goesalimentos.com.br',
 
   serviceArea: 'Jales e toda a região',
 

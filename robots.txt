@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devbrunogoes.github.io/GoesAlimentos/sitemap.xml
+Sitemap: https://www.goesalimentos.com.br/sitemap.xml
