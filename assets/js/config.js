@@ -29,6 +29,10 @@ export const SITE = {
   legalName: '36.128.805 ELIANA CORREA DOS SANTOS',
   cnpj: '36.128.805/0001-62',
 
+  // Número do registro no SISP (Serviço de Inspeção de São Paulo), como aparece no rótulo.
+  // Vazio = a linha "Registro SISP nº" não aparece na seção Qualidade.
+  sispNumber: '',
+
   // Endereço completo (número 510, informado pela empresa; o cartão do CNPJ traz 508). Exibido no rodapé e na Política de Privacidade.
   // A seção "Onde estamos" (index.html) e o mapa têm o endereço escrito no HTML: altere lá também.
   address: 'Rua Affonso Merotti, 510 — Parque Industrial III, Jales/SP — CEP 15700-598',

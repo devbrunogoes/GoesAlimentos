@@ -3,6 +3,9 @@
  * Somente informações presentes no projeto original e nos rótulos das fotos:
  * descrições do site anterior, pesos e dizeres impressos nas embalagens.
  * Para incluir um produto, basta adicionar um item aqui (e a foto em assets/img/optimized).
+ * A ordem desta lista é a ordem na vitrine. `featured: true` mostra a etiqueta "Carro-chefe".
+ * `image: null` mostra a logo da Goes no lugar da foto.
+ * `newPackaging: true` mostra a etiqueta "Embalagem nova" (e o produto entra no destaque da vitrine).
  */
 
 export const CATEGORIES = [
@@ -15,26 +18,17 @@ const IMG = 'assets/img/optimized/';
 
 export const PRODUCTS = [
   {
-    id: 'torresmo-pre-frito-1kg',
+    id: 'torresmo-100g',
     category: 'torresmo',
-    name: 'Pururuca Goes 1kg Pré-frita',
+    name: 'Pururuca Goes 100g',
     description:
-      'Preparada artesanalmente e vendida sob encomenda, para chegar mais fresca. Basta finalizar na hora para ter crocância perfeita em poucos minutos, com sabor marcante e padronização ideal para bares, eventos e revendas.',
-    presentation: '1 kg',
-    facts: ['Pré-frita', 'Sob encomenda'],
-    image: IMG + 'torresmo-pre-frito-1kg.webp',
-    imageAlt: 'Pacote de 1 kg da Pururuca Pré-frita Goes Alimentos',
-  },
-  {
-    id: 'torresmo-1kg',
-    category: 'torresmo',
-    name: 'Pururuca Goes 1kg',
-    description:
-      'Ideal para eventos, bares, revendas e para quem não abre mão de quantidade e qualidade. Feita sob encomenda, para um produto sempre fresco, crocante e padronizado.',
-    presentation: '1 kg',
-    facts: ['Sob encomenda'],
-    image: IMG + 'torresmo-1kg.webp',
-    imageAlt: 'Pacote de 1 kg da Pururuca Goes Alimentos',
+      'Pequena no tamanho, gigante no sabor. Perfeito para um lanche rápido ou para levar na bolsa. Crocância irresistível e tempero equilibrado.',
+    presentation: '100 g',
+    featured: true,
+    newPackaging: true,
+    facts: ['Sem conservantes', 'Zero carboidrato', 'Frita na gordura de porco', 'Não contém glúten', 'Não contém aromatizante'],
+    image: IMG + 'torresmo-100g-v2.webp',
+    imageAlt: 'Pacote de 100 g da Pururuca Goes Alimentos, na nova embalagem com o mascote da Goes',
   },
   {
     id: 'torresmo-200g',
@@ -43,20 +37,45 @@ export const PRODUCTS = [
     description:
       'A porção prática, sem abrir mão do sabor. Crocante na medida certa e feita com o mesmo padrão de qualidade da versão tradicional. Ótimo para acompanhar uma bebida gelada ou dar um toque especial às receitas.',
     presentation: '200 g',
-    facts: ['Não contém glúten', 'Não contém aromatizante'],
-    image: IMG + 'torresmo-200g.webp',
-    imageAlt: 'Pacote de 200 g da Pururuca Goes Alimentos',
+    featured: true,
+    newPackaging: true,
+    facts: ['Sem conservantes', 'Zero carboidrato', 'Frita na gordura de porco', 'Não contém glúten', 'Não contém aromatizante'],
+    image: IMG + 'torresmo-200g-v2.webp',
+    imageAlt: 'Pacote de 200 g da Pururuca Goes Alimentos, na nova embalagem com o mascote da Goes',
   },
   {
-    id: 'torresmo-100g',
+    id: 'torresmo-50g',
     category: 'torresmo',
-    name: 'Pururuca Goes 100g',
+    name: 'Pururuca Goes 50g',
     description:
-      'Pequena no tamanho, gigante no sabor. Perfeito para um lanche rápido ou para levar na bolsa. Crocância irresistível e tempero equilibrado.',
-    presentation: '100 g',
-    facts: ['Não contém glúten', 'Não contém aromatizante'],
-    image: IMG + 'torresmo-100g.webp',
-    imageAlt: 'Pacote de 100 g da Pururuca Goes Alimentos',
+      'A menor porção da linha Goes, com o mesmo preparo artesanal: crocante, sem conservantes e frita na gordura de porco. Prática para experimentar, levar na bolsa ou vender no balcão.',
+    presentation: '50 g',
+    newPackaging: true,
+    facts: ['Sem conservantes', 'Zero carboidrato', 'Frita na gordura de porco', 'Não contém glúten', 'Não contém aromatizante'],
+    image: IMG + 'torresmo-50g.webp',
+    imageAlt: 'Pacote de 50 g da Pururuca Goes Alimentos, na nova embalagem com o mascote da Goes',
+  },
+  {
+    id: 'torresmo-1kg',
+    category: 'torresmo',
+    name: 'Pururuca Goes 1kg',
+    description:
+      'Ideal para eventos, bares, revendas e para quem não abre mão de quantidade e qualidade. Feita sob encomenda, para um produto sempre fresco, crocante e padronizado.',
+    presentation: '1 kg',
+    facts: ['Sem conservantes', 'Zero carboidrato', 'Frita na gordura de porco', 'Sob encomenda'],
+    image: IMG + 'torresmo-1kg.webp',
+    imageAlt: 'Pacote de 1 kg da Pururuca Goes Alimentos',
+  },
+  {
+    id: 'torresmo-pre-frito-1kg',
+    category: 'torresmo',
+    name: 'Pururuca Goes 1kg Pré-frita',
+    description:
+      'Preparada artesanalmente e vendida sob encomenda, para chegar mais fresca. Basta finalizar na hora para ter crocância perfeita em poucos minutos, com sabor marcante e padronização ideal para bares, eventos e revendas.',
+    presentation: '1 kg',
+    facts: ['Sem conservantes', 'Zero carboidrato', 'Frita na gordura de porco', 'Pré-frita', 'Sob encomenda'],
+    image: IMG + 'torresmo-pre-frito-1kg.webp',
+    imageAlt: 'Pacote de 1 kg da Pururuca Pré-frita Goes Alimentos',
   },
   {
     id: 'tempero-caseiro-500g',

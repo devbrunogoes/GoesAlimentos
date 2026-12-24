@@ -16,7 +16,7 @@ export function initSiteData() {
     }
   });
 
-  [['legalName', '[data-legal-name]'], ['cnpj', '[data-cnpj]']].forEach(([key, selector]) => {
+  [['legalName', '[data-legal-name]'], ['cnpj', '[data-cnpj]'], ['sispNumber', '[data-sisp-number]']].forEach(([key, selector]) => {
     if (!SITE[key]) return;
     document.querySelectorAll(selector).forEach((target) => {
       target.textContent = SITE[key];

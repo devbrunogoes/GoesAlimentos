@@ -244,7 +244,65 @@
   to { opacity: 1; transform: none; }
 }
 
-.product-card__media { overflow: hidden; background: #e9e6e0; aspect-ratio: 5 / 6; }
+.product-card__media { position: relative; overflow: hidden; background: #e9e6e0; aspect-ratio: 5 / 6; }
+.product-card__media--placeholder { display: grid; place-items: center; background: var(--black); }
+.product-card__media.product-card__media--placeholder img { width: 62%; height: auto; object-fit: contain; }
+.product-card:hover .product-card__media.product-card__media--placeholder img { transform: none; }
+.product-card__badge {
+  position: absolute;
+  top: 0.9rem;
+  left: 0.9rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--black);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 12px rgb(23 21 19 / 0.25);
+}
+.product-card__badge[hidden] { display: none; }
+.product-card__badge--new { left: auto; right: 0.9rem; background: var(--black); color: var(--beige); }
+
+/* Destaque da embalagem nova, no topo da vitrine */
+.new-pack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem);
+  margin-bottom: 2.5rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.5rem, 4vw, 3rem);
+  border-radius: var(--radius);
+  background: var(--black);
+  color: var(--offwhite);
+}
+.new-pack__eyebrow {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--black);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.new-pack h3 { max-width: 22ch; margin-bottom: 0.7rem; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem); line-height: 1.12; }
+.new-pack__text p:last-child { max-width: 34rem; color: var(--muted-on-dark); font-size: var(--text-lg); }
+.new-pack__photos { display: flex; gap: 0.75rem; }
+.new-pack__photos img {
+  width: clamp(6rem, 11vw, 9rem);
+  height: auto;
+  border-radius: var(--radius);
+  background: var(--black-3);
+}
+.new-pack__photos img:nth-child(odd) { margin-top: 1.25rem; }
+
+@media (max-width: 47.99em) {
+  .new-pack { grid-template-columns: 1fr; }
+  .new-pack__photos img { width: calc(33.333% - 0.5rem); }
+}
 .product-card__media img {
   width: 100%;
   height: 100%;

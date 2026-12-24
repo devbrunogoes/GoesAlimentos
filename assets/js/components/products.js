@@ -23,8 +23,17 @@ export function initProducts() {
     card.style.setProperty('--i', String(index % 3));
 
     const img = card.querySelector('[data-img]');
-    img.src = product.image;
-    img.alt = product.imageAlt;
+    if (product.image) {
+      img.src = product.image;
+      img.alt = product.imageAlt;
+    } else {
+      // sem foto ainda: logo da Goes no lugar
+      img.src = 'assets/img/optimized/logo-goes-dourado.webp';
+      img.alt = product.imageAlt;
+      img.closest('.product-card__media').classList.add('product-card__media--placeholder');
+    }
+    if (product.featured) card.querySelector('[data-badge]').hidden = false;
+    if (product.newPackaging) card.querySelector('[data-badge-new]').hidden = false;
 
     card.querySelector('[data-name]').textContent = product.name;
     card.querySelector('[data-presentation]').textContent = product.presentation;
@@ -107,7 +116,7 @@ function publishStructuredData() {
         '@type': 'Product',
         name: product.name,
         description: product.description,
-        image: absolute(product.image),
+        ...(product.image ? { image: absolute(product.image) } : {}),
         category: CATEGORIES.find((c) => c.id === product.category)?.label,
         brand: { '@type': 'Brand', name: SITE.name },
         url: `${SITE.url}#produtos`,

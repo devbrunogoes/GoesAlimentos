@@ -74,8 +74,8 @@
 .facts { background: var(--beige); color: var(--black); }
 .facts__list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem clamp(1.5rem, 4vw, 3.5rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem clamp(1.5rem, 3vw, 3rem);
   padding-block: clamp(2rem, 4vw, 3rem);
 }
 .facts__list strong {
@@ -87,7 +87,10 @@
 }
 .facts__list span { font-size: var(--text-sm); }
 
-@media (max-width: 47.99em) {
+@media (max-width: 63.99em) {
+  .facts__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 30em) {
   .facts__list { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 
@@ -227,9 +230,54 @@
   align-items: start;
 }
 
-.quality__photos { display: grid; gap: 1rem; }
+/* Garantias: Selo SISP e sem conservantes */
+.assurances {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.assurance {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--radius);
+  background: var(--offwhite);
+}
+.assurance h3 { margin-bottom: 0.6rem; font-size: var(--text-h3); line-height: 1.2; }
+.assurance p { color: var(--muted); }
+.assurance--seal { background: var(--black); color: var(--offwhite); }
+.assurance--seal p { color: var(--muted-on-dark); }
+.assurance--seal .assurance__reg { margin-top: 0.85rem; color: var(--beige); font-size: var(--text-sm); font-weight: 600; }
+
+.assurance__badge {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  color: var(--beige);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.assurance__badge--light { color: var(--gold-text); }
+.assurance__badge .icon { width: 1.9rem; height: 1.9rem; stroke-width: 2.4; }
+
+@media (max-width: 47.99em) {
+  .assurances { grid-template-columns: 1fr; }
+}
+@media (max-width: 30em) {
+  .assurance { flex-direction: column; }
+}
+
+.quality__photos { display: grid; gap: 1rem; align-self: center; }
 .quality__photos figure { margin: 0; }
-.quality__photos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.quality__photos img { width: 100%; height: auto; }
 .quality__photos figcaption { margin-top: 0.6rem; color: var(--muted); font-size: var(--text-sm); font-weight: 600; }
 
 .pillars { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
@@ -257,6 +305,48 @@
 }
 @media (max-width: 40em) {
   .pillars { grid-template-columns: 1fr; }
+}
+
+/* ---------- Avaliações do Google ---------- */
+.reviews__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+.reviews__head .section-head { margin-bottom: 0; }
+
+.reviews__summary { display: grid; grid-template-columns: auto auto; align-items: center; gap: 0.1rem 0.9rem; }
+.reviews__summary[hidden] { display: none; }
+.reviews__score { grid-row: span 2; font-family: var(--font-display); font-size: clamp(2.75rem, 2rem + 2.5vw, 3.75rem); line-height: 1; }
+.reviews__count { color: var(--muted); font-size: var(--text-sm); }
+
+.reviews__stars { display: inline-flex; gap: 0.15rem; color: var(--gold); }
+.reviews__stars .icon { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.reviews__stars .is-empty { color: var(--beige); opacity: 0.55; }
+
+.reviews__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.6rem 1.5rem;
+  border-radius: var(--radius);
+  background: var(--offwhite-2);
+}
+.review blockquote { margin: 0; }
+.review blockquote p { font-size: 1.0625rem; line-height: 1.6; }
+.review footer { margin-top: auto; padding-top: 0.25rem; font-size: var(--text-sm); }
+.review cite { display: block; font-style: normal; font-weight: 700; }
+.review__meta { color: var(--muted); }
+
+.reviews__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.reviews__actions [hidden] { display: none; }
+
+@media (max-width: 30em) {
+  .reviews__actions .btn { flex: 1 1 100%; }
 }
 
 /* ---------- 6. Chamada comercial ---------- */
